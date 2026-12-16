@@ -41,7 +41,7 @@
   },
   "homepage": "https://github.com/apappas1129/git-synced#readme",
   "dependencies": {
-    "@inquirer/prompts": "^8.5.2",
+    "@inquirer/prompts": "^9.0.0",
     "cheerio": "^1.0.0",
     "yocto-spinner": "^1.2.0",
     "yoctocolors": "^2.1.1"
